@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍭 ¡Hola! Soy Kura (sjcandy)
+# 🍭 ¡Hola! Soy Cedalion (sjcandy)
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&width=600&lines=%E2%9C%A8+Desarrolladora+Full+Stack+%E2%9C%A8;%F0%9F%9A%80+Creadora+de+Herramientas+%C3%9Atiles;%F0%9F%92%96+Amante+del+C%C3%B3digo+Limpio;%F0%9F%8C%9F+Siempre+Aprendiendo" alt="Typing SVG" />
 
@@ -25,7 +25,7 @@ class Desarrollador:
 
 
 yo = Desarrollador(
-    nombre="Kura",
+    nombre="Cedalion",
     username="sjcandy",
     lenguajes=["Python", "JavaScript", "CSS", "HTML"],
     especialidades=["Automatización", "Web Development", "Tools Creation"],
