@@ -1,8 +1,10 @@
-<div align="center">
-
 # 🍭 ¡Hola! Soy Cedalion (sjcandy)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&width=600&lines=%E2%9C%A8+Desarrolladora+Full+Stack+%E2%9C%A8;%F0%9F%9A%80+Creadora+de+Herramientas+%C3%9Atiles;%F0%9F%92%96+Amante+del+C%C3%B3digo+Limpio;%F0%9F%8C%9F+Siempre+Aprendiendo" alt="Typing SVG" />
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&width=650&lines=✨+Desarrollador+de+Software+✨;🚀+Creador+de+Herramientas+Útiles;💖+Amante+del+Código+Limpio;🐧+Entusiasta+de+Linux+y+Open+Source;🌟+Siempre+Aprendiendo" alt="Typing SVG" />
+
+**Construyendo herramientas, explorando tecnologías y convirtiendo ideas en código.**
 
 </div>
 
@@ -10,51 +12,66 @@
 
 ## 🚀 Sobre Mí
 
+¡Bienvenido a mi perfil! Soy **Cedalion**, desarrollador apasionado por la tecnología, la automatización y la creación de herramientas que resuelven problemas reales.
+
+Me gusta experimentar con diferentes tecnologías, construir aplicaciones útiles y mejorar constantemente mis habilidades.
+
 ```python
 class Desarrollador:
-    def __init__(self, nombre, username, lenguajes, especialidades, pasiones, estado_actual):
-        self.nombre = nombre
-        self.username = username
-        self.lenguajes = lenguajes
-        self.especialidades = especialidades
-        self.pasiones = pasiones
-        self.estado_actual = estado_actual
-    
-    def decir_hola(self):
-        print(f"¡Hola! Soy {self.nombre} ({self.username}). Gracias por visitar mi perfil 🎉")
+
+    def __init__(self):
+        self.nombre = "Cedalion"
+        self.username = "sjcandy"
+
+        self.lenguajes = [
+            "Python",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ]
+
+        self.especialidades = [
+            "Automatización",
+            "Desarrollo Web",
+            "Herramientas para Linux",
+            "Integración de Inteligencia Artificial"
+        ]
+
+        self.pasiones = [
+            "Código limpio",
+            "Open Source",
+            "Innovación",
+            "Resolver problemas"
+        ]
+
+        self.estado = "Construyendo el futuro, una línea a la vez 💻"
+
+    def presentacion(self):
+        print(f"¡Hola! Soy {self.nombre} (@{self.username})")
+        print(self.estado)
 
 
-yo = Desarrollador(
-    nombre="Cedalion",
-    username="sjcandy",
-    lenguajes=["Python", "JavaScript", "CSS", "HTML"],
-    especialidades=["Automatización", "Web Development", "Tools Creation"],
-    pasiones=["Código limpio", "Innovación", "Resolver problemas"],
-    estado_actual="Construyendo el futuro, una línea a la vez 💻"
-)
-
-
-yo.decir_hola()
-
+yo = Desarrollador()
+yo.presentacion()
 ```
 
 ---
 
-## 🛠️ Tecnologías & Herramientas
+## 🛠️ Tecnologías y Herramientas
 
 <div align="center">
 
 ### Lenguajes de Programación
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-### Herramientas & Frameworks
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+
+### Herramientas y Entornos
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,linux,bash" />
+
+### Desarrollo e Inteligencia Artificial
+
+<img src="https://skillicons.dev/icons?i=flask,linux,git" />
 
 </div>
 
@@ -62,15 +79,26 @@ yo.decir_hola()
 
 ## 🌟 Proyectos Destacados
 
+Estos son algunos de los proyectos en los que he trabajado.
+
 <div align="center">
 
-| 🚀 Proyecto | 📝 Descripción | 🛠️ Tech Stack | ⭐ Stars |
-|-------------|----------------|----------------|----------|
-| **[ModernFetch](https://github.com/sjcandy/modernfetch)** | Herramienta moderna de fetch | Python | ![Stars](https://img.shields.io/github/stars/sjcandy/modernfetch?style=social) |
-| **[KeyForge](https://github.com/sjcandy/KeyForge)** | Generador de claves avanzado | CSS | ![Stars](https://img.shields.io/github/stars/sjcandy/KeyForge?style=social) |
-| **[YouTube Voice Control](https://github.com/sjcandy/youtube-voice-control)** | Control por voz para YouTube | Python | ![Stars](https://img.shields.io/github/stars/sjcandy/youtube-voice-control?style=social) |
-| **[TerminalFolio](https://github.com/sjcandy/TerminalFolio)** | Portfolio estilo terminal | JavaScript | ![Stars](https://img.shields.io/github/stars/sjcandy/TerminalFolio?style=social) |
-| **[CatScan](https://github.com/sjcandy/catScan)** | Herramienta de escaneo | JavaScript | ![Stars](https://img.shields.io/github/stars/sjcandy/catScan?style=social) |
+| 🚀 Proyecto | 📝 Descripción | 🛠️ Tecnología |
+|:---|:---|:---|
+| [**Airgeddon GUI**](https://github.com/sjcandy/airgeddon-gui) | Interfaz gráfica de escritorio para Airgeddon en Linux, con consola PTY y exploración de redes. | JavaScript |
+| [**ModernFetch**](https://github.com/sjcandy/modernfetch) | Herramienta para mostrar información del sistema Linux desde la terminal, con salida enriquecida y JSON. | Python |
+| [**KeyForge**](https://github.com/sjcandy/KeyForge) | Generador y gestor de contraseñas con interfaz y temas visuales. | HTML / CSS |
+| [**YouTube Voice Control**](https://github.com/sjcandy/youtube-voice-control) | Control de reproducción de YouTube mediante reconocimiento de comandos de voz. | Python |
+| [**TerminalFolio**](https://github.com/sjcandy/TerminalFolio) | Portfolio interactivo con estética de terminal y navegación mediante comandos. | JavaScript |
+| [**CatScan**](https://github.com/sjcandy/catScan) | Aplicación web que utiliza Flask y Gemini para analizar imágenes de gatos y estimar sus características. | Python / Flask / Gemini |
+
+</div>
+
+### 🔍 Explora mis proyectos
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/Explorar_mis_repositorios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sjcandy?tab=repositories)
 
 </div>
 
@@ -80,31 +108,36 @@ yo.decir_hola()
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sjcandy&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjcandy&layout=compact&langs_count=8&theme=radical"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sjcandy&show_icons=true&theme=radical&include_all_commits=true&hide_border=true" alt="Estadísticas de GitHub de Cedalion" />
 
-</div>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjcandy&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Lenguajes más utilizados por Cedalion" />
 
-<div align="center">
+<br/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sjcandy&theme=radical)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sjcandy&theme=radical&hide_border=true" alt="Actividad de Cedalion en GitHub" />
 
 </div>
 
 ---
 
-## 🎯 Lo que me Motiva
+## 🎯 Mi Filosofía de Desarrollo
 
 ```javascript
-const miFilosofia = {
-    codigo: "Escribir código que otros puedan entender y mantener",
-    aprendizaje: "Nunca dejar de aprender nuevas tecnologías",
-    comunidad: "Contribuir al ecosistema open source",
+const filosofia = {
+    codigo: "Escribir código limpio, legible y mantenible",
+
+    aprendizaje: "Nunca dejar de aprender",
+
+    comunidad: "Contribuir al ecosistema Open Source",
+
     innovacion: "Crear herramientas que simplifiquen la vida",
-    calidad: "La excelencia no es un acto, sino un hábito"
+
+    calidad: "Cada detalle importa",
+
+    objetivo: "Convertir ideas en proyectos reales"
 };
 
-console.log("🚀 Siempre en busca de nuevos desafíos!");
+console.log("🚀 Siempre en busca de nuevos desafíos.");
 ```
 
 ---
@@ -114,45 +147,63 @@ console.log("🚀 Siempre en busca de nuevos desafíos!");
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sjcandy)
+
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sofialopez200122/)
+
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sofia.lopez.427794)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-email@ejemplo.com)
 
 </div>
 
 ---
 
-## 🎨 Actividad Reciente
+
+## 📈 Actividad en GitHub
 
 <div align="center">
 
-[![Kura's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sjcandy&theme=merko)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://github.com/sjcandy.png" width="110" style="border-radius:50%;" alt="Cedalion"/>
+
+### 🍭 Cedalion — GitHub Activity
+
+[![Actividad de Cedalion](https://gitshine.com/graph?username=sjcandy&theme=github-compact)](https://github.com/sjcandy)
+
+</div>
+
+
+---
+
+## 💡 Datos Curiosos
+
+<div align="center">
+
+🍭 Mi username `sjcandy` refleja mi identidad digital.
+
+🐧 Me gusta explorar Linux y descubrir nuevas herramientas.
+
+💻 Cada proyecto es una oportunidad para aprender algo nuevo.
+
+🚀 Creo en el poder del código para transformar ideas en soluciones.
+
+✨ Siempre hay algo nuevo que construir.
 
 </div>
 
 ---
 
-## 💡 Dato Curioso
-
 <div align="center">
 
-```
-🍭 Mi username "sjcandy" refleja mi dulce pasión por el código
-🎯 Cada proyecto es una oportunidad para aprender algo nuevo
-🚀 Creo en el poder del código para cambiar el mundo
-```
+### 🌟 "El código es poesía en movimiento." 🌟
 
-</div>
+<img src="https://komarev.com/ghpvc/?username=sjcandy&color=FF6B9D&style=flat-square&label=Visitas+al+perfil" alt="Visitas al perfil" />
 
----
+<img src="https://img.shields.io/github/followers/sjcandy?style=social" alt="Seguidores de GitHub" />
 
-<div align="center">
+<br/><br/>
 
-### 🌟 "El código es poesía en movimiento" 🌟
+**¡Gracias por visitar mi perfil!**
 
-![Profile Views](https://komarev.com/ghpvc/?username=sjcandy&color=brightgreen&style=flat-square)
-![Followers](https://img.shields.io/github/followers/sjcandy?style=social)
+Si alguno de mis proyectos te resulta útil, considera dejarle una ⭐.
 
-**¡Gracias por visitar mi perfil! No olvides darle ⭐ a mis repositorios si te gustan!**
+<sub>Desarrollado con 💖 por Cedalion · @sjcandy</sub>
 
 </div>
