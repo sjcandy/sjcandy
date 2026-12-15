@@ -59,17 +59,11 @@ Me gusta experimentar con diferentes tecnologías, explorar Linux, desarrollar a
 
 ## 📊 Estadísticas de GitHub
 
-<div align="center">
+\<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sjcandy&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00E1FF&icon_color=00BFFF&text_color=FFFFFF&rank_icon=github" alt="Estadísticas de GitHub" />
+\<table> \<tr> \<td> \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=sjcandy&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00E1FF&icon_color=00BFFF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sjcandy\&show_icons=true\&theme=transparent\&hide_border=true\&bg_color=0D1117\&title_color=00E1FF\&icon_color=00BFFF\&text_color=FFFFFF\&rank_icon=github)" alt="Estadísticas de GitHub" /> \</td> \<td> \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sjcandy&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00E1FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=sjcandy\&layout=compact\&theme=transparent\&hide_border=true\&bg_color=0D1117\&title_color=00E1FF\&text_color=FFFFFF)" alt="Lenguajes más utilizados" /> \</td> \</tr> \<tr> \<td colspan="2" align="center"> \<img src="[https://streak-stats.demolab.com?user=sjcandy&theme=transparent&hide_border=true&background=0D1117&ring=00E1FF&fire=00BFFF&currStreakLabel=00E1FF&sideLabels=00BFFF&dates=FFFFFF](https://streak-stats.demolab.com?user=sjcandy\&theme=transparent\&hide_border=true\&background=0D1117\&ring=00E1FF\&fire=00BFFF\&currStreakLabel=00E1FF\&sideLabels=00BFFF\&dates=FFFFFF)" alt="Racha de contribuciones" /> \</td> \</tr> \</table>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjcandy&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00E1FF&text_color=FFFFFF" alt="Lenguajes más utilizados" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=sjcandy&theme=transparent&hide_border=true&background=0D1117&ring=00E1FF&fire=00BFFF&currStreakLabel=00E1FF&sideLabels=00BFFF&dates=FFFFFF" alt="Racha de contribuciones" />
-
-</div>
+\</div>
 
 ---
 
@@ -77,7 +71,7 @@ Me gusta experimentar con diferentes tecnologías, explorar Linux, desarrollar a
 
 <div align="center">
 
-<img src="https://github.com/sjcandy.png" width="120" height="120" alt="Avatar de Cedalion" style="border-radius: 50%; border: 3px solid #00E1FF;" />
+<img src="https://images.weserv.nl/?url=github.com/sjcandy.png&w=240&h=240&fit=cover&mask=circle" width="120" alt="Avatar circular de Cedalion" />
 
 ###  Cedalion — GitHub Activity
 
