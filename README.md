@@ -1,4 +1,8 @@
+<div align="center">
+
 # 🍭 ¡Hola! Soy Cedalion (sjcandy)
+
+</div>
 
 <div align="center">
 
